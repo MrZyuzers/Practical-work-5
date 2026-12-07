@@ -24,7 +24,7 @@ public class Task1QuickSort {
     // сортирует кусок массива от left до right включительно
     static void quickSort(int[] array, int left, int right) {
         if (left >= right) {
-            return; // один элемент или пустой кусок - делать нечего
+            return;
         }
 
         // опорный элемент - середина текущего диапазона
